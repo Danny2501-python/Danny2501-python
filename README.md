@@ -32,6 +32,16 @@ My focus is the intersection of business intelligence, analytics and data engine
 
 ## 03 / Featured projects
 
+| [![datalab](assets/datalab.svg)](https://github.com/Danny2501-python/khoa-hoc-data-cho-nguoi-moi-bat-dau) | [![pipeline](assets/pipeline.svg)](https://github.com/Danny2501-python/data-engineering-platform) |
+| :---: | :---: |
+
+| [![credit](assets/credit.svg)](https://github.com/Danny2501-python/Loan-Default) | [![motor](assets/motor.svg)](https://github.com/Danny2501-python/Motor-RP-Analyst) |
+| :---: | :---: |
+
+| [![perceptron](assets/perceptron.svg)](https://github.com/Danny2501-python/Machine-Learning-Perceptron-model) | [![activity](assets/activity.svg)](https://github.com/Danny2501-python/Physical-Activity-Monitoring-Reasearch) |
+| :---: | :---: |
+
+
 | Project | Engineering & business focus |
 | :--- | :--- |
 | **[DataLab Study ↗](https://datalabstudy.pages.dev/)** · [Source code](https://github.com/Danny2501-python/khoa-hoc-data-cho-nguoi-moi-bat-dau) | Vietnamese learning platform with Excel, SQL, Power BI and Data Engineering labs using synthetic banking data. |
@@ -77,14 +87,31 @@ My focus is the intersection of business intelligence, analytics and data engine
 
 ETL / ELT · Reconciliation · Master data · Data quality
 
+### Skills coverage
+
+| Capability group | Tools / practices | Coverage count |
+| :--- | :--- | :--- |
+| Analytics & BI | SQL, Python, Power BI, Tableau, DAX, Power Query | ■■■■■■ 6 |
+| Data engineering | Airflow, dbt, PostgreSQL, Docker | ■■■■ 4 |
+| Data quality | Validation, reconciliation, completeness, consistency | ■■■■ 4 |
+
+Counts represent listed tools or practices, not proficiency ratings.
+
 ## 06 / How I approach data
 
 ```mermaid
 flowchart LR
- A[Source systems] --> B[Ingest & transform]
- B --> C[Validate & reconcile]
- C --> D[Reporting datasets]
- D --> E[BI & business insights]
+ A[Source systems] --> B[Ingestion / Airflow]
+ B --> C[Raw data / landing]
+ C --> D[Staging / SQL and dbt]
+ D --> E[Intermediate transformations]
+ E --> F[Dimensions and facts]
+ F --> G[Semantic model / DAX]
+ G --> H[Power BI and Tableau]
+ D -.-> Q[Data quality and reconciliation]
+ F -.-> Q
+ Q -.-> R[Monitoring and remediation]
+ H --> I[Business decisions]
 ```
 
 ### Delivery principles
@@ -107,7 +134,19 @@ For the full employment history and qualifications, see my [CV](https://github.c
 
 **MSc Financial Data Analytics** — University of Sussex
 
-## 09 / Connect & explore
+## 09 / GitHub statistics
+
+[![GitHub contributions](https://ghchart.rshah.org/3987ef/Danny2501-python)](https://github.com/Danny2501-python)
+
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDanny2501-python&query=%24.public_repos&label=Public%20repositories&color=3987ef)](https://github.com/Danny2501-python?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/Danny2501-python?style=flat&color=3987ef)](https://github.com/Danny2501-python?tab=followers)
+
+Statistics are supplied by third-party public-data widgets and may be temporarily unavailable.
+
+## 10 / Connect & explore
+
+[Interactive portfolio source](https://github.com/Danny2501-python/portfolio-)
+
 
 | Resource | Link |
 | :--- | :--- |
