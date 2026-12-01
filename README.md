@@ -1,27 +1,73 @@
-![Three-dimensional data visualisation with layered glass and a bar chart](https://raw.githubusercontent.com/Danny2501-python/Background/54dfd90a4b4a4066b4c1c169f48839ae51b47fcf/assets/data-analyst-cover.webp)
+<div align="center">
 
-# Vuong Duc Thang
+![Vuong Duc Thang — Data Analytics and Engineering](assets/profile-hero.svg)
 
-**Data Analyst · Business Intelligence & Data Engineering**
+[![CV](https://img.shields.io/badge/VIEW_CV-163B5D?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Danny2501-python/Background/blob/main/Vuong_Duc_Thang_Data_Analyst.pdf)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-126C80?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danny2501-python/Background)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-185ABC?style=for-the-badge)](https://www.linkedin.com/in/duc-thang-5956b11a7/)
 
-I build reliable reporting datasets, validate operational metrics and turn business requirements into Power BI and Tableau dashboards. My work spans banking, motor insurance and healthcare operations.
+**Data Analyst · Business Intelligence · Data Engineering**
 
-**[CV (PDF)](https://github.com/Danny2501-python/Background/blob/main/Vuong_Duc_Thang_Data_Analyst.pdf)** · **[Portfolio](https://github.com/Danny2501-python/Background)** · **[LinkedIn](https://www.linkedin.com/in/duc-thang-5956b11a7/)**
+I build reliable reporting datasets, validate operational metrics and turn business requirements into Power BI and Tableau dashboards across banking, motor insurance and healthcare operations.
 
-## Selected impact
+</div>
 
-- **1M+ transactions analysed** with SQL for banking reporting at Techcombank.
-- **80% less time spent on Excel-based reporting** after introducing Power BI dashboards at Techcombank.
-- **Monitoring views delivered within 15 minutes** of underwriting changes going live at Hastings Direct.
+## 01 / Business impact
 
-## Featured projects
+| Banking analytics | Reporting automation | Insurance monitoring |
+| :---: | :---: | :---: |
+| **1M+** | **80%** | **15 min** |
+| Transactions analysed with SQL | Less time spent on Excel-based reporting | Monitoring views delivered after underwriting changes went live |
+| Techcombank | Techcombank | Hastings Direct |
 
-| Project | What it demonstrates |
-| --- | --- |
-| **[DataLab Study](https://datalabstudy.pages.dev/)** · [Source](https://github.com/Danny2501-python/khoa-hoc-data-cho-nguoi-moi-bat-dau) | Vietnamese learning platform for Excel, SQL, Power BI and Data Engineering, with practical labs and synthetic banking data. |
-| **[Data Engineering Platform](https://github.com/Danny2501-python/data-engineering-platform)** | End-to-end pipeline using Airflow, dbt, PostgreSQL and Docker. |
-| **[Loan Default](https://github.com/Danny2501-python/Loan-Default)** | Python project on credit-risk modelling. |
+## 02 / Featured projects
 
-**Analytics & BI** · SQL, Python, Power BI, DAX, Power Query, Tableau  
-**Data engineering & quality** · Airflow, ETL/ELT, reconciliation, master data  
-**Education** · MSc Financial Data Analytics, University of Sussex
+| Project | Engineering & business focus |
+| :--- | :--- |
+| **[DataLab Study ↗](https://datalabstudy.pages.dev/)** · [Source code](https://github.com/Danny2501-python/khoa-hoc-data-cho-nguoi-moi-bat-dau) | Vietnamese learning platform with Excel, SQL, Power BI and Data Engineering labs using synthetic banking data. |
+| **[Data Engineering Platform](https://github.com/Danny2501-python/data-engineering-platform)** | End-to-end data pipeline with Airflow, dbt, PostgreSQL and Docker. |
+| **[Loan Default](https://github.com/Danny2501-python/Loan-Default)** | Credit-risk modelling in Python. |
+
+## 03 / Technology stack
+
+**Analytics & BI**
+
+![SQL](https://img.shields.io/badge/SQL-264A73?style=flat-square)
+![Python](https://img.shields.io/badge/Python-264A73?style=flat-square&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-806510?style=flat-square&logo=powerbi&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-264A73?style=flat-square&logo=tableau&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-264A73?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power_Query-264A73?style=flat-square)
+
+**Data engineering & quality**
+
+![Airflow](https://img.shields.io/badge/Airflow-126C80?style=flat-square&logo=apacheairflow&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-126C80?style=flat-square&logo=dbt&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-126C80?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-126C80?style=flat-square&logo=docker&logoColor=white)
+
+ETL / ELT · Reconciliation · Master data · Data quality
+
+## 04 / How I approach data
+
+```mermaid
+flowchart LR
+ A[Source systems] --> B[Ingest & transform]
+ B --> C[Validate & reconcile]
+ C --> D[Reporting datasets]
+ D --> E[BI & business insights]
+```
+
+## 05 / Education
+
+**MSc Financial Data Analytics** — University of Sussex
+
+---
+
+<div align="center">
+
+**Reliable data. Clear insights. Better decisions.**
+
+[Explore my repositories](https://github.com/Danny2501-python?tab=repositories)
+
+</div>
