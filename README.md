@@ -90,9 +90,14 @@ My focus is the intersection of business intelligence, analytics and data engine
 ![Docker](https://img.shields.io/badge/Docker-087EA4?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-087EA4?style=flat-square&logo=kubernetes&logoColor=white)
 
-**Storage & distributed data**
+**Databases — SQL & NoSQL**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-087EA4?style=flat-square&logo=postgresql&logoColor=white)
+![Oracle Database](https://img.shields.io/badge/Oracle_Database-C74634?style=flat-square)
+![NoSQL](https://img.shields.io/badge/NoSQL-087EA4?style=flat-square)
+
+**Storage & distributed data**
+
 ![MinIO](https://img.shields.io/badge/MinIO-087EA4?style=flat-square&logo=minio&logoColor=white)
 ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-087EA4?style=flat-square&logo=apachehadoop&logoColor=white)
 
@@ -112,10 +117,10 @@ ETL / ELT · Reconciliation · Master data · Data quality
 | Capability group | Tools / practices | Coverage count |
 | :--- | :--- | :--- |
 | Analytics & BI | SQL, Python, Power BI, Tableau, DAX, Power Query | ■■■■■■ 6 |
-| Data engineering | Airflow, dbt, PostgreSQL, Docker, Kubernetes, MinIO, Trino, Presto, Apache Hadoop, AWS | ■■■■■■■■■■ 10 |
+| Data engineering | Airflow, dbt, PostgreSQL, Docker, Kubernetes, MinIO, Trino, Presto, Apache Hadoop, AWS, Oracle Database, NoSQL | ■■■■■■■■■■■■ 12 |
 | Data quality | Validation, reconciliation, completeness, consistency | ■■■■ 4 |
 
-Counts represent listed tools or practices, not proficiency ratings.
+Counts represent listed technologies, technology categories or practices, not proficiency ratings.
 
 ## 06 / How I approach data
 
