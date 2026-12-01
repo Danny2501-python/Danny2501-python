@@ -99,19 +99,139 @@ Counts represent listed tools or practices, not proficiency ratings.
 
 ## 06 / How I approach data
 
+> Reference architecture — an illustrative end-to-end design, not a claim that every project uses every component.
+
+### 6.1 — End-to-end data platform
+
+```mermaid
+flowchart TD
+ subgraph S["01 · Business requirements and sources"]
+ direction LR
+ R["KPI dictionary / grain / SLA"] --> A["Core applications"]
+ R --> B["APIs / files / operational systems"]
+ end
+ subgraph I["02 · Ingestion and Bronze"]
+ direction LR
+ C["Batch / incremental ingestion"] --> D["Raw immutable snapshots"]
+ D --> E["Metadata / load audit"]
+ end
+ subgraph T["03 · Silver — integration and transformation"]
+ direction LR
+ F["Staging: cast / standardise"] --> G["Deduplicate / resolve keys"]
+ G --> H["Business rules / joins / enrichment"]
+ end
+ subgraph M["04 · Gold — analytical serving"]
+ direction LR
+ J["Conformed dimensions"] --> L["Fact tables / defined grain"]
+ K["Business reference data"] --> L
+ L --> N["Data marts / KPI aggregates"]
+ end
+ subgraph BI["05 · Semantic layer and BI"]
+ direction LR
+ O["Relationships / DAX measures"] --> P["RLS / refresh / performance"]
+ P --> U["Power BI / Tableau dashboards"]
+ end
+ subgraph V["06 · Operations and governance"]
+ direction LR
+ Q["Schema / uniqueness / null checks"] --> W["Reconciliation / KPI validation"]
+ W --> X["Alerts / incident resolution"]
+ Y["Git / CI / lineage / documentation"] --> X
+ end
+ A --> C
+ B --> C
+ D --> F
+ H --> J
+ H --> K
+ H --> L
+ N --> O
+ U --> Z["Business decisions / feedback"]
+ Z -.-> R
+ E -.-> Q
+ F -.-> Q
+ L -.-> W
+ N -.-> W
+ P -.-> X
+ classDef source fill:#e8f2ff,stroke:#6298db,color:#15365d
+ classDef bronze fill:#fff1df,stroke:#d79a52,color:#63401b
+ classDef silver fill:#edf5fa,stroke:#819fb9,color:#23435c
+ classDef gold fill:#fff5cb,stroke:#d5b44b,color:#5d4915
+ classDef bi fill:#e3f7ee,stroke:#55a985,color:#184e3b
+ classDef ops fill:#f1eaff,stroke:#9976c9,color:#42276b
+ class R,A,B source
+ class C,D,E bronze
+ class F,G,H silver
+ class J,K,L,N gold
+ class O,P,U,Z bi
+ class Q,W,X,Y ops
+```
+
+### 6.2 — Layer responsibilities and controls
+
+| Layer | Key engineering decisions | Quality gate / output |
+| :--- | :--- | :--- |
+| Requirements | KPI formula, owner, dimensions, grain, SLA | Approved metric contract |
+| Ingestion | Batch vs incremental, watermark, retries, idempotency | Source count, freshness, ingestion audit |
+| Bronze | Preserve source values, partitions, ingestion timestamp | Reproducible raw snapshots |
+| Silver | Data types, deduplication, business keys, mapping and joins | Uniqueness, nulls, referential integrity |
+| Gold | Star schema, fact grain, conformed dimensions, aggregation | Reconciled reporting datasets |
+| Semantic | Explicit measures, date relationships, RLS, refresh strategy | Validated KPI and filter behaviour |
+| BI | Visual hierarchy, drill-through, business context | User acceptance and reporting delivery |
+| Operations | Scheduling, monitoring, lineage, Git and CI | Incident response, regression checks |
+
+### 6.3 — Example dimensional model
+
+Illustrative lending analytics model using synthetic concepts only.
+
+```mermaid
+erDiagram
+ DIM_DATE ||--o{ FACT_LOAN_SNAPSHOT : date_key
+ DIM_CUSTOMER ||--o{ FACT_LOAN_SNAPSHOT : customer_key
+ DIM_PRODUCT ||--o{ FACT_LOAN_SNAPSHOT : product_key
+ DIM_BRANCH ||--o{ FACT_LOAN_SNAPSHOT : branch_key
+ FACT_LOAN_SNAPSHOT {
+   date snapshot_date
+   string loan_account_id
+   int customer_key
+   int product_key
+   int branch_key
+   decimal outstanding_balance
+   decimal interest_income
+   int days_past_due
+ }
+ DIM_DATE {
+   int date_key PK
+   date calendar_date
+ }
+ DIM_CUSTOMER {
+   int customer_key PK
+   string customer_segment
+ }
+ DIM_PRODUCT {
+   int product_key PK
+   string product_group
+ }
+ DIM_BRANCH {
+   int branch_key PK
+   string region
+ }
+```
+
+**Grain:** one row per loan account per snapshot date. Outstanding balance is semi-additive across time; interest income requires a defined recognition period. KPI definitions must be reconciled with the approved business rules before reporting.
+
+### 6.4 — Delivery and operational feedback
+
 ```mermaid
 flowchart LR
- A[Source systems] --> B[Ingestion / Airflow]
- B --> C[Raw data / landing]
- C --> D[Staging / SQL and dbt]
- D --> E[Intermediate transformations]
- E --> F[Dimensions and facts]
- F --> G[Semantic model / DAX]
- G --> H[Power BI and Tableau]
- D -.-> Q[Data quality and reconciliation]
- F -.-> Q
- Q -.-> R[Monitoring and remediation]
- H --> I[Business decisions]
+ A["Define KPI"] --> B["Develop SQL / dbt"]
+ B --> C["Automated tests"]
+ C --> D{"Reconciliation passed?"}
+ D -- No --> E["Investigate / fix"]
+ E --> B
+ D -- Yes --> F["Review / deploy"]
+ F --> G["Refresh semantic model"]
+ G --> H["UAT / release"]
+ H --> I["Monitor freshness / quality"]
+ I -.-> A
 ```
 
 ### Delivery principles
