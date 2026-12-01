@@ -80,10 +80,30 @@ My focus is the intersection of business intelligence, analytics and data engine
 
 **Data engineering & quality**
 
+**Orchestration & transformation**
+
 ![Airflow](https://img.shields.io/badge/Airflow-087EA4?style=flat-square&logo=apacheairflow&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-087EA4?style=flat-square&logo=dbt&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-087EA4?style=flat-square&logo=postgresql&logoColor=white)
+
+**Containers & infrastructure**
+
 ![Docker](https://img.shields.io/badge/Docker-087EA4?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-087EA4?style=flat-square&logo=kubernetes&logoColor=white)
+
+**Storage & distributed data**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-087EA4?style=flat-square&logo=postgresql&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-087EA4?style=flat-square&logo=minio&logoColor=white)
+![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-087EA4?style=flat-square&logo=apachehadoop&logoColor=white)
+
+**Distributed SQL engines**
+
+![Trino](https://img.shields.io/badge/Trino-087EA4?style=flat-square&logo=trino&logoColor=white)
+![Presto](https://img.shields.io/badge/Presto-087EA4?style=flat-square&logo=presto&logoColor=white)
+
+**Cloud platform**
+
+![AWS](https://img.shields.io/badge/AWS-087EA4?style=flat-square&logo=amazonwebservices&logoColor=white)
 
 ETL / ELT · Reconciliation · Master data · Data quality
 
@@ -92,7 +112,7 @@ ETL / ELT · Reconciliation · Master data · Data quality
 | Capability group | Tools / practices | Coverage count |
 | :--- | :--- | :--- |
 | Analytics & BI | SQL, Python, Power BI, Tableau, DAX, Power Query | ■■■■■■ 6 |
-| Data engineering | Airflow, dbt, PostgreSQL, Docker | ■■■■ 4 |
+| Data engineering | Airflow, dbt, PostgreSQL, Docker, Kubernetes, MinIO, Trino, Presto, Apache Hadoop, AWS | ■■■■■■■■■■ 10 |
 | Data quality | Validation, reconciliation, completeness, consistency | ■■■■ 4 |
 
 Counts represent listed tools or practices, not proficiency ratings.
