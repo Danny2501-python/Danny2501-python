@@ -128,67 +128,9 @@ Counts represent listed technologies, technology categories or practices, not pr
 
 ### 6.1 — End-to-end data platform
 
-```mermaid
-flowchart TD
- subgraph S["01 · Business requirements and sources"]
- direction LR
- R["KPI dictionary / grain / SLA"] --> A["Core applications"]
- R --> B["APIs / files / operational systems"]
- end
- subgraph I["02 · Ingestion and Bronze"]
- direction LR
- C["Batch / incremental ingestion"] --> D["Raw immutable snapshots"]
- D --> E["Metadata / load audit"]
- end
- subgraph T["03 · Silver — integration and transformation"]
- direction LR
- F["Staging: cast / standardise"] --> G["Deduplicate / resolve keys"]
- G --> H["Business rules / joins / enrichment"]
- end
- subgraph M["04 · Gold — analytical serving"]
- direction LR
- J["Conformed dimensions"] --> L["Fact tables / defined grain"]
- K["Business reference data"] --> L
- L --> N["Data marts / KPI aggregates"]
- end
- subgraph BI["05 · Semantic layer and BI"]
- direction LR
- O["Relationships / DAX measures"] --> P["RLS / refresh / performance"]
- P --> U["Power BI / Tableau dashboards"]
- end
- subgraph V["06 · Operations and governance"]
- direction LR
- Q["Schema / uniqueness / null checks"] --> W["Reconciliation / KPI validation"]
- W --> X["Alerts / incident resolution"]
- Y["Git / CI / lineage / documentation"] --> X
- end
- A --> C
- B --> C
- D --> F
- H --> J
- H --> K
- H --> L
- N --> O
- U --> Z["Business decisions / feedback"]
- Z -.-> R
- E -.-> Q
- F -.-> Q
- L -.-> W
- N -.-> W
- P -.-> X
- classDef source fill:#e8f2ff,stroke:#6298db,color:#15365d
- classDef bronze fill:#fff1df,stroke:#d79a52,color:#63401b
- classDef silver fill:#edf5fa,stroke:#819fb9,color:#23435c
- classDef gold fill:#fff5cb,stroke:#d5b44b,color:#5d4915
- classDef bi fill:#e3f7ee,stroke:#55a985,color:#184e3b
- classDef ops fill:#f1eaff,stroke:#9976c9,color:#42276b
- class R,A,B source
- class C,D,E bronze
- class F,G,H silver
- class J,K,L,N gold
- class O,P,U,Z bi
- class Q,W,X,Y ops
-```
+[![End-to-End Data Platform Architecture — 3D reference design](assets/data-architecture-3d.svg)](assets/data-architecture-3d.svg)
+
+*Click the diagram to view the full-size architecture.*
 
 ### 6.2 — Layer responsibilities and controls
 
