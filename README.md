@@ -1,6 +1,6 @@
 <div align="center">
 
-![Vuong Duc Thang — Data Analytics and Engineering](assets/profile-hero.svg)
+![Isometric analytics dashboards and data infrastructure](assets/project-cover.webp)
 
 [![CV](https://img.shields.io/badge/VIEW_CV-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Danny2501-python/Background/blob/main/Vuong_Duc_Thang_Data_Analyst.pdf)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-087EA4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danny2501-python/Background)
@@ -32,29 +32,19 @@ My focus is the intersection of business intelligence, analytics and data engine
 
 ## 03 / Featured projects
 
-| [![datalab](assets/datalab.svg)](https://github.com/Danny2501-python/khoa-hoc-data-cho-nguoi-moi-bat-dau) | [![pipeline](assets/pipeline.svg)](https://github.com/Danny2501-python/data-engineering-platform) |
-| :---: | :---: |
-
-| [![credit](assets/credit.svg)](https://github.com/Danny2501-python/Loan-Default) | [![motor](assets/motor.svg)](https://github.com/Danny2501-python/Motor-RP-Analyst) |
-| :---: | :---: |
-
-| [![perceptron](assets/perceptron.svg)](https://github.com/Danny2501-python/Machine-Learning-Perceptron-model) | [![activity](assets/activity.svg)](https://github.com/Danny2501-python/Physical-Activity-Monitoring-Reasearch) |
-| :---: | :---: |
-
-
-| Project | Engineering & business focus |
+| Area | Projects |
 | :--- | :--- |
-| **[DataLab Study ↗](https://datalabstudy.pages.dev/)** · [Source code](https://github.com/Danny2501-python/khoa-hoc-data-cho-nguoi-moi-bat-dau) | Vietnamese learning platform with Excel, SQL, Power BI and Data Engineering labs using synthetic banking data. |
-| **[Data Engineering Platform](https://github.com/Danny2501-python/data-engineering-platform)** | End-to-end data pipeline with Airflow, dbt, PostgreSQL and Docker. |
-| **[Loan Default](https://github.com/Danny2501-python/Loan-Default)** | Credit-risk modelling in Python. |
+| **Data engineering** | [End-to-end Airflow and dbt pipeline](https://github.com/Danny2501-python/data-engineering-platform) · [Data project workspace and Customer 360 study](https://github.com/Danny2501-python/Project) |
+| **Analytics and BI** | [Motor insurance pricing case study](https://github.com/Danny2501-python/Motor-RP-Analyst) · [DataLab Study and banking BI labs](https://github.com/Danny2501-python/khoa-hoc-data-cho-nguoi-moi-bat-dau) |
+| **Machine learning and research** | [Loan default classification](https://github.com/Danny2501-python/Loan-Default) · [Food export classification](https://github.com/Danny2501-python/Machine-Learning-Perceptron-model) · [Wearable activity monitoring](https://github.com/Danny2501-python/Physical-Activity-Monitoring-Reasearch) |
+| **HCI data platform** | [Data ingestion and orchestration](https://github.com/Danny2501-python/hci-data_ops) · [dbt models and analytics serving](https://github.com/Danny2501-python/hci-data_serving) · [Kubernetes infrastructure](https://github.com/Danny2501-python/hci-infrastructure) |
+| **Portfolio** | [Portfolio website source](https://github.com/Danny2501-python/portfolio-) · [CV and professional background](https://github.com/Danny2501-python/Background) |
 
-### Explore more projects
+### Where to start
 
-| Repository | Subject |
-| :--- | :--- |
-| [Motor RP Analyst](https://github.com/Danny2501-python/Motor-RP-Analyst) | Motor insurance analytics |
-| [Machine Learning — Perceptron](https://github.com/Danny2501-python/Machine-Learning-Perceptron-model) | Machine learning fundamentals |
-| [Physical Activity Monitoring Research](https://github.com/Danny2501-python/Physical-Activity-Monitoring-Reasearch) | Physical activity monitoring research |
+- Explore the [Airflow and dbt pipeline](https://github.com/Danny2501-python/data-engineering-platform#architecture) for orchestration, data modeling and tests.
+- Open [DataLab Study](https://datalabstudy.pages.dev/) for Vietnamese learning materials and hands-on labs.
+- Review the [food export notebook](https://github.com/Danny2501-python/Machine-Learning-Perceptron-model/blob/main/Draft.ipynb) for a complete MLP classification example.
 
 ## 04 / Core capabilities
 
