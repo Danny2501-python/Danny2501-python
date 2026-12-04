@@ -1,6 +1,9 @@
 <div align="center">
 
-![Isometric analytics dashboards and data infrastructure](assets/project-cover.webp)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/project-cover-motion.webp">
+  <img src="assets/project-cover.webp" alt="Isometric analytics dashboards and data infrastructure">
+</picture>
 
 [![CV](https://img.shields.io/badge/VIEW_CV-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Danny2501-python/Background/blob/main/Vuong_Duc_Thang_Data_Analyst.pdf)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-087EA4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danny2501-python/Background)
